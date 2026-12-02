@@ -1,0 +1,4 @@
+hosting:
+  health: /healthcheck
+release:
+  command: python /app/seed.py

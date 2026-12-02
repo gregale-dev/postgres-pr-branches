@@ -1,0 +1,5 @@
+.env*
+__pycache__
+
+# Gregale local project context
+.gregale/

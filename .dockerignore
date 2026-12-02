@@ -1,0 +1,6 @@
+.git
+.env*
+.gitignore
+smoke.py
+README.md
+__pycache__
